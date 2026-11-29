@@ -1,19 +1,21 @@
 {
-  "startedAt": "2026-11-28T06:25:25Z",
-  "finishedAt": "2026-11-28T06:26:30Z",
-  "status": "PARTIAL",
+  "startedAt": "2026-11-29T06:25:53Z",
+  "finishedAt": "2026-11-29T06:26:23Z",
+  "status": "SUCCESS",
   "sources": {
     "siconfi": {
       "status": "SUCCESS",
       "records": 6,
       "newRecords": 0,
-      "durationSeconds": 19.2,
-      "lastSuccessAt": "2026-11-28T06:25:44Z"
+      "durationSeconds": 19.3,
+      "lastSuccessAt": "2026-11-29T06:26:12Z"
     },
     "transferegov": {
-      "status": "FAILED",
-      "message": "HTTP Error 503: Service Unavailable",
-      "lastSuccessAt": "2026-11-25T06:29:09Z"
+      "status": "SUCCESS",
+      "records": 5,
+      "newRecords": 0,
+      "durationSeconds": 11.1,
+      "lastSuccessAt": "2026-11-29T06:26:23Z"
     },
     "transparencia": {
       "status": "SKIPPED",
