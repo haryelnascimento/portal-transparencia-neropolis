@@ -1,21 +1,21 @@
 {
-  "startedAt": "2026-12-12T06:29:47Z",
-  "finishedAt": "2026-12-12T06:30:10Z",
+  "startedAt": "2026-12-13T06:29:56Z",
+  "finishedAt": "2026-12-13T06:30:20Z",
   "status": "SUCCESS",
   "sources": {
     "siconfi": {
       "status": "SUCCESS",
       "records": 6,
       "newRecords": 0,
-      "durationSeconds": 13.4,
-      "lastSuccessAt": "2026-12-12T06:30:00Z"
+      "durationSeconds": 13.9,
+      "lastSuccessAt": "2026-12-13T06:30:10Z"
     },
     "transferegov": {
       "status": "SUCCESS",
       "records": 5,
       "newRecords": 0,
-      "durationSeconds": 9.8,
-      "lastSuccessAt": "2026-12-12T06:30:10Z"
+      "durationSeconds": 9.9,
+      "lastSuccessAt": "2026-12-13T06:30:20Z"
     },
     "transparencia": {
       "status": "SKIPPED",
