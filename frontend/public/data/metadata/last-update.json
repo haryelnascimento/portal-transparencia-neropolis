@@ -1,20 +1,18 @@
 {
-  "startedAt": "2026-12-23T06:26:11Z",
-  "finishedAt": "2026-12-23T06:26:32Z",
-  "status": "SUCCESS",
+  "startedAt": "2026-12-24T06:25:25Z",
+  "finishedAt": "2026-12-24T06:25:44Z",
+  "status": "PARTIAL",
   "sources": {
     "siconfi": {
       "status": "SUCCESS",
       "records": 6,
       "newRecords": 0,
-      "durationSeconds": 10.3,
-      "lastSuccessAt": "2026-12-23T06:26:21Z"
+      "durationSeconds": 18.2,
+      "lastSuccessAt": "2026-12-24T06:25:44Z"
     },
     "transferegov": {
-      "status": "SUCCESS",
-      "records": 5,
-      "newRecords": 0,
-      "durationSeconds": 10.6,
+      "status": "FAILED",
+      "message": "HTTP Error 403: Forbidden",
       "lastSuccessAt": "2026-12-23T06:26:32Z"
     },
     "transparencia": {
